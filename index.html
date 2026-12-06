@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco-Blob 3D: Urban Sustainability Defender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-left">
+      <div class="stat green" id="ui-level">Sector 1 / 5</div>
+      <div class="hp-wrap">
+        <span class="stat blue" id="ui-hp-text">HP: 150 / 150</span>
+        <div class="hp-bar"><div id="ui-hp-fill"></div></div>
+      </div>
+    </div>
+    <div class="hud-center">
+      <div class="stat amber" id="ui-nodes">Eco-Nodes: 0 / 3</div>
+      <div class="stat white" id="ui-score">Score: 0</div>
+    </div>
+    <div class="hud-right">
+      <span class="controls-hint"><b>WASD</b> Move &bull; <b>Q/E / Arrows / Drag</b> Turn &bull; <b>SPACE</b> Solar Blast</span>
+    </div>
+  </div>
+
+  <div id="banner">Explore the 3D city! Touch glowing amber Eco-Nodes to restore clean tech &amp; blast Smog Bots with SPACE.</div>
+
+  <div id="overlay">
+    <div class="modal">
+      <h1 id="ov-title">Eco-Blob 3D: Realistic Edition</h1>
+      <p id="ov-desc">
+        Guide your bouncy Eco-Blob through 5 polluted city sectors! Repair broken sustainability beacons,
+        learn real urban climate solutions, and blast Smog Bots with solar plasma.
+      </p>
+      <div class="difficulty-row">
+        <label for="diff-select">Difficulty:</label>
+        <select id="diff-select">
+          <option value="easy" selected>Relaxed (Balanced &amp; Forgiving)</option>
+          <option value="normal">Standard</option>
+          <option value="hard">Overdrive</option>
+        </select>
+      </div>
+      <button id="start-btn">Launch 3D City</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
